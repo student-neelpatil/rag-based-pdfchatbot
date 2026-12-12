@@ -1,6 +1,6 @@
 const express = require("express");
 const multer = require("multer");
-const pdfParse = require("pdf-parse"); // ✅ FIX
+const pdfParse = require("pdf-parse"); 
 
 const router = express.Router();
 const upload = multer({ storage: multer.memoryStorage() });
